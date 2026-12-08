@@ -15,3 +15,6 @@ Thumbs.db
 cv/generate-cv-*.js
 cv/archiwum/generate-cv-*.js
 cv/**/CHANGELOG-*tailored-cv*.md
+
+# Zagniezdzone repo (archiwum), nie podmodul: przez nie padala publikacja strony od 2026-11-07
+cv/archiwum/cv-deliverymanager/

@@ -60,7 +60,7 @@ const C = {
     { d: 'BEng · Production Management & Engineering', s: 'Warsaw University of Technology', y: '2012-2016', x: '' },
     { d: 'Rotary Youth Exchange', s: 'Brazil, Liceum ANGLO, Penápolis', y: '2009-2010', x: '' },
   ],
-  certs: ['Advanced Business Analytics in Power BI, LabMasters, 2026', 'Using AI in Business Development, Google / SGH, 2026', 'SQL Advanced, LabMasters, 2025', 'Business Analytics in Power BI, LabMasters, 2022', 'Six Sigma, SGH, 2020', 'PRINCE2 Foundation, AXELOS, 2020', 'Project Management, INCODO, 2016'],
+  certs: ['Advanced Business Analytics in Power BI, LabMasters, 2026', 'Using AI in Business Development, Google / SGH, 2026', 'ITIL Foundation (Version 5), PeopleCert, 2026', 'SQL Advanced, LabMasters, 2025', 'Business Analytics in Power BI, LabMasters, 2022', 'Six Sigma, SGH, 2020', 'PRINCE2 Foundation, AXELOS, 2020', 'Project Management, INCODO, 2016'],
   langs: [ ['Polish', 'Native'], ['English', 'Advanced'], ['Portuguese', 'Upper-Intermediate · CELPE-Bras'], ['Italian', 'Basic'] ],
 };
 
